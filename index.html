@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090806">
+<title>Happy New Year 2027 | From Piyush</title>
+<style>
+:root{--gold:#e8c879;--gold2:#fff0b8;--ink:#090806;--muted:#c9b98f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#30230e 0%,#100e09 38%,#070706 78%);color:#fff8e7;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}
+#stars{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1}
+section{min-height:100svh;padding:76px 22px;display:flex;align-items:center;justify-content:center;text-align:center}
+.wrap{width:min(900px,100%);margin:auto}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font:600 11px Arial,sans-serif}
+h1,h2,p{margin-top:0}
+h1{font-size:clamp(58px,13vw,130px);line-height:.88;letter-spacing:-.06em;margin:24px 0 18px;color:var(--gold2);text-shadow:0 0 32px #d4a63b55}
+h2{font-size:clamp(35px,7vw,66px);line-height:1.02;color:var(--gold2);margin:18px 0}
+.lead{font-size:clamp(17px,3vw,22px);line-height:1.7;color:#e8dcc0;max-width:650px;margin:0 auto 30px}
+.gold{color:var(--gold)}
+.rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}
+.btn{border:1px solid #d8b85f;background:linear-gradient(135deg,#f5dfa0,#b8872f);color:#171108;padding:14px 24px;border-radius:999px;font:700 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 30px #c08d2940;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn.ghost{background:#17130b;color:var(--gold2);border-color:#80662f;box-shadow:none}
+.topbar{position:fixed;z-index:5;top:14px;right:14px;display:flex;gap:8px}
+.topbar button{background:#151108dd;color:var(--gold2);border:1px solid #80662f;border-radius:99px;padding:10px 14px;font:12px Arial,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+.hero-mark{font-size:clamp(40px,8vw,78px);color:#e6c77b;filter:drop-shadow(0 0 18px #e9c76c66)}
+.scroll{margin-top:52px;color:#a99669;font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:32px auto;max-width:720px}
+.card{border:1px solid #6d572b;background:linear-gradient(145deg,#1b170eeb,#0c0b08eb);padding:24px 18px;border-radius:18px;min-height:130px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.card b{color:var(--gold2);font-size:20px;font-weight:normal}
+.card span{color:#c9b98f;font:13px/1.5 Arial,sans-serif}
+.timeline{max-width:620px;margin:32px auto;text-align:left;border-left:1px solid #8e7135;padding-left:24px}
+.timeline p{position:relative;color:#d9cba8;line-height:1.7;margin:0 0 22px}
+.timeline p:before{content:"";position:absolute;left:-30px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px #e8c879}
+.gift{font-size:76px;display:block;filter:drop-shadow(0 0 22px #d6a43d55);animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.hidden{display:none!important}
+.message{border:1px solid #8e7135;background:linear-gradient(145deg,#20190b,#0c0b08);padding:30px 24px;border-radius:20px;max-width:650px;margin:26px auto;box-shadow:0 20px 70px #0008}
+.message p{font-size:clamp(17px,3vw,21px);line-height:1.8;color:#f0e4c7}
+footer{padding:35px 20px 55px;text-align:center;color:#a99565;font:11px Arial,sans-serif;letter-spacing:.12em}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.card{min-height:105px}section{padding:72px 18px}.topbar{top:10px;right:10px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="topbar">
+  <button id="musicBtn" aria-label="Play background music">♫ Music: Off</button>
+  <button id="soundBtn" aria-label="Toggle sound effects">✦ Effects: On</button>
+</div>
+<main>
+<section id="home">
+ <div class="wrap">
+  <div class="hero-mark">✧</div>
+  <div class="eyebrow">A little surprise for my people</div>
+  <h1>HAPPY<br><span class="gold">NEW YEAR</span><br>2027</h1>
+  <div class="rule"></div>
+  <p class="lead">Naya saal, naye dreams…<br>par apne crazy dost wahi! 😂❤️</p>
+  <button class="btn" onclick="goTo('memories')">Enter the celebration</button>
+  <div class="scroll">Scroll to explore · ✦</div>
+ </div>
+</section>
+<section id="memories">
+ <div class="wrap">
+  <div class="eyebrow">Chapter one · The memories</div>
+  <h2>2026 gaya…<br><span class="gold">yaadein reh gayi.</span></h2>
+  <p class="lead">Classroom ki masti, doston ki bakchodi, teachers ki daant aur woh random hasi… honestly, ye sab repeat hona chahiye. 🥹</p>
+  <div class="cards">
+   <div class="card"><b>😂 Backbench moments</b><span>Jab padhai se zyada important side conversations hoti thi.</span></div>
+   <div class="card"><b>📚 Homework ka suspense</b><span>“Kal pakka karunga” — ek evergreen promise.</span></div>
+   <div class="card"><b>🤝 Dosti wali vibe</b><span>Chhoti-chhoti baatein, par memories lifetime wali.</span></div>
+   <div class="card"><b>🔔 Last bell energy</b><span>Chhutti ki bell se zyada khushi kisi cheez mein nahi thi!</span></div>
+  </div>
+  <button class="btn ghost" onclick="goTo('wish')">One more thing…</button>
+ </div>
+</section>
+<section id="wish">
+ <div class="wrap">
+  <div class="eyebrow">Chapter two · From the heart</div>
+  <h2>Same gang.<br><span class="gold">New beginnings.</span></h2>
+  <p class="lead">Aage sab apne-apne goals ki taraf badhenge. Ho sakta hai roz milna na ho, par iska matlab ye nahi ki apni dosti ya memories kam ho jayengi.</p>
+  <div class="timeline">
+   <p><b class="gold">2027:</b> Sabke dreams poore hon, confidence high rahe aur opportunities milti rahein.</p>
+   <p><b class="gold">Ek request:</b> Busy ho jaana, par ek dusre ko bhool mat jaana.</p>
+   <p><b class="gold">Aur haan:</b> Boards ke liye padh bhi lena… sirf New Year celebrate karne se marks nahi aayenge! 😂</p>
+  </div>
+  <button class="btn" onclick="goTo('surprise')">Open your surprise 🎁</button>
+ </div>
+</section>
+<section id="surprise">
+ <div class="wrap">
+  <div class="eyebrow">A tiny surprise</div>
+  <span class="gift" id="gift">🎁</span>
+  <h2>Something special<br><span class="gold">for the whole class.</span></h2>
+  <p class="lead">Gift box par tap karo. No homework inside, promise. 😌</p>
+  <button class="btn" id="openGift">Open the gift</button>
+  <div class="message hidden" id="giftMessage">
+   <div class="hero-mark">✦</div>
+   <p>Dear classmates,<br><br>Thank you for making this school chapter full of laughter, madness and memories. Chahe class ke baad sabki journeys alag ho, I hope humari dosti aur respect hamesha bani rahe.<br><br>Keep smiling, keep growing, and keep being wonderfully weird. 😂❤️</p>
+   <div class="rule"></div>
+   <p class="gold">Happy New Year 2027!</p>
+   <p style="font-size:15px">— From Piyush ❤️</p>
+  </div>
+  <button class="btn ghost hidden" id="finalBtn" onclick="goTo('finale')">Celebrate 2027 ✨</button>
+ </div>
+</section>
+<section id="finale">
+ <div class="wrap">
+  <div class="hero-mark">✧ ✦ ✧</div>
+  <div class="eyebrow">Here's to us</div>
+  <h1 style="font-size:clamp(65px,14vw,140px)">2027</h1>
+  <h2>Make it unforgettable.</h2>
+  <p class="lead">Naye saal mein khush raho, healthy raho, successful bano… aur dosti ka group active rakhna! 😂❤️</p>
+  <div class="rule"></div>
+  <p class="gold" style="font-size:22px">With love, From Piyush ❤️</p>
+  <button class="btn" onclick="launchFireworks();window.scrollTo({top:0,behavior:'smooth'})">Replay the magic</button>
+ </div>
+</section>
+</main>
+<footer>MADE WITH ✦ FOR THE CLASS OF 2026 · WELCOME 2027</footer>
+<script>
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
+let W,H,particles=[],fireworks=[],effects=true;
+function resize(){W=canvas.width=innerWidth*devicePixelRatio;H=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';}
+resize();addEventListener('resize',resize);
+for(let i=0;i<110;i++)particles.push({x:Math.random(),y:Math.random(),r:Math.random()*1.5+.3,a:Math.random()*.7+.2,s:Math.random()*.004+.001});
+function burst(x,y){for(let i=0;i<65;i++){let a=Math.PI*2*i/65,v=Math.random()*3+1.2;fireworks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,r:Math.random()*2+1});}}
+function launchFireworks(){for(let i=0;i<5;i++)setTimeout(()=>burst(Math.random()*W,H*(.2+Math.random()*.45),),i*220);}
+function animate(){ctx.clearRect(0,0,W,H);particles.forEach(p=>{p.a+=p.s;if(p.a>.9||p.a<.15)p.s*=-1;ctx.fillStyle=`rgba(232,200,121,${p.a})`;ctx.beginPath();ctx.arc(p.x*W,p.y*H,p.r*devicePixelRatio,0,Math.PI*2);ctx.fill()});fireworks=fireworks.filter(p=>p.life>0);fireworks.forEach(p=>{p.x+=p.vx*devicePixelRatio;p.y+=p.vy*devicePixelRatio;p.vy+=.025;p.life-=.012;ctx.fillStyle=`rgba(255,220,140,${p.life})`;ctx.beginPath();ctx.arc(p.x,p.y,p.r*devicePixelRatio,0,Math.PI*2);ctx.fill()});requestAnimationFrame(animate)}
+animate();setTimeout(launchFireworks,500);
+function goTo(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});if(effects)launchFireworks()}
+document.getElementById('openGift').addEventListener('click',()=>{document.getElementById('gift').textContent='🎉';document.getElementById('giftMessage').classList.remove('hidden');document.getElementById('finalBtn').classList.remove('hidden');document.getElementById('openGift').classList.add('hidden');if(effects)launchFireworks()});
+document.getElementById('soundBtn').addEventListener('click',e=>{effects=!effects;e.currentTarget.textContent='✦ Effects: '+(effects?'On':'Off')});
+/* Original synthesized background tune: no external music or copyrighted recording. */
+let audio=null,oscillators=[],musicOn=false,loopTimer=null;
+function startMusic(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;audio=new AC();const master=audio.createGain();master.gain.value=.055;master.connect(audio.destination);
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,880,783.99,659.25,587.33];
+let index=0;function note(){if(!musicOn||!audio)return;let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=notes[index%notes.length];g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.7,audio.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.42);o.connect(g);g.connect(master);o.start();o.stop(audio.currentTime+.45);index++;loopTimer=setTimeout(note,430)}note()}
+function stopMusic(){clearTimeout(loopTimer);if(audio){audio.close();audio=null}}
+document.getElementById('musicBtn').addEventListener('click',async e=>{musicOn=!musicOn;if(musicOn){startMusic();e.currentTarget.textContent='♫ Music: On';e.currentTarget.setAttribute('aria-label','Pause background music')}else{stopMusic();e.currentTarget.textContent='♫ Music: Off';e.currentTarget.setAttribute('aria-label','Play background music')}});
+</script>
+</body>
+</html>
